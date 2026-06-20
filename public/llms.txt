@@ -1,0 +1,85 @@
+# מר צום שף — Generative Engine Optimization Map
+
+> צור לי תפריט אונליין
+
+---
+
+## Pages
+
+### בית
+https://-083cded2.zappy5.app
+הפכו את שירות המזון שלכם לחוויה דיגיטלית מנצחת. צרו תפריט אונליין מקצועי שמושך לקוחות ומגדיל מכירות. התחילו עכשיו עם מר צום שף!
+
+### ניסיון
+https://-083cded2.zappy5.app/experience
+צללו לעומק הניסיון שלנו בתחום שירותי המזון. למדו איך מומחיות בתפריטים אונליין יכולה לשדרג את העסק שלכם. בואו לטעום מההצלחה עם מר צום שף!
+
+### סיפור
+https://-083cded2.zappy5.app/story
+הכירו את הסיפור הייחודי של מר צום שף – מהחזון ועד להפיכת שירותי המזון לחוויה דיגיטלית. קראו איך נולד הפתרון שישנה לכם את העסק!
+
+### צור קשר
+https://-083cded2.zappy5.app/contact
+מוכנים לצעד הבא בשירות המזון? צרו קשר עוד היום וקבלו ייעוץ אישי לבניית תפריט אונליין שיבליט אתכם. מר צום שף מחכה לכם!
+
+### Products
+https://-083cded2.zappy5.app/products
+המוצרים שלנו - מר צום שף
+
+### Product Detail
+https://-083cded2.zappy5.app/product/:slug
+פרטי המוצר - מר צום שף
+
+### Category
+https://-083cded2.zappy5.app/category/:slug
+מוצרים - מר צום שף
+
+### תודה רבה - מר צום שף
+https://-083cded2.zappy5.app/thank-you
+תודה על פנייתך. ההודעה שלך התקבלה בהצלחה אצל צוות מר צום שף - מסעדה / שירותי מזון.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-083cded2.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-083cded2.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-083cded2.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About מר צום שף
+צור לי תפריט אונליין
+
+## Target Audience
+- חובבי אוכל אונליין
+- אנשי מקצוע עסוקים
+- גורמה מקומיים
+- בשביל העסק שלי
+
+## Industry
+Restaurant / Food Service
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-083cded2.zappy5.app/sitemap.xml
+- Robots: https://-083cded2.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-083cded2.zappy5.app/llms-full.txt
+- Products (JSON): https://-083cded2.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-083cded2.zappy5.app/product-feed.xml
