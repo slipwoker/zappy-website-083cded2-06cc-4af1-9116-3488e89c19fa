@@ -2,13 +2,13 @@
 
 צור לי תפריט אונליין
 
-Source: https://-083cded2.zappy5.app
+Source: https://example.com
 
 ---
 
 ## צרו תפריט אונליין שיהפוך אתכם למובילים — מר צום שף
 
-URL: https://-083cded2.zappy5.app
+URL: https://example.com
 Description: הפכו את שירות המזון שלכם לחוויה דיגיטלית מנצחת. צרו תפריט אונליין מקצועי שמושך לקוחות ומגדיל מכירות. התחילו עכשיו עם מר צום שף!
 
 צרו תפריט אונליין שיהפוך אתכם למובילים — מר צום שף
@@ -479,7 +479,7 @@ Description: הפכו את שירות המזון שלכם לחוויה דיגי�
 
 ## גלו איך ניסיון בשירות אוכל הופך להצלחה — מר צום שף
 
-URL: https://-083cded2.zappy5.app/experience
+URL: https://example.com/experience
 Description: צללו לעומק הניסיון שלנו בתחום שירותי המזון. למדו איך מומחיות בתפריטים אונליין יכולה לשדרג את העסק שלכם. בואו לטעום מההצלחה עם מר צום שף!
 
 גלו איך ניסיון בשירות אוכל הופך להצלחה — מר צום שף
@@ -868,7 +868,7 @@ Description: צללו לעומק הניסיון שלנו בתחום שירותי
 
 ## הסיפור שמאחורי שירות המזון המושלם שלכם — מר צום שף
 
-URL: https://-083cded2.zappy5.app/story
+URL: https://example.com/story
 Description: הכירו את הסיפור הייחודי של מר צום שף – מהחזון ועד להפיכת שירותי המזון לחוויה דיגיטלית. קראו איך נולד הפתרון שישנה לכם את העסק!
 
 הסיפור שמאחורי שירות המזון המושלם שלכם — מר צום שף
@@ -1307,7 +1307,7 @@ Description: הכירו את הסיפור הייחודי של מר צום שף �
 
 ## דברו איתנו והתחילו מהפכת תפריט דיגיטלי — מר צום שף
 
-URL: https://-083cded2.zappy5.app/contact
+URL: https://example.com/contact
 Description: מוכנים לצעד הבא בשירות המזון? צרו קשר עוד היום וקבלו ייעוץ אישי לבניית תפריט אונליין שיבליט אתכם. מר צום שף מחכה לכם!
 
 דברו איתנו והתחילו מהפכת תפריט דיגיטלי — מר צום שף
@@ -1669,7 +1669,7 @@ Description: מוכנים לצעד הבא בשירות המזון? צרו קשר
 
 ## מוצרים
 
-URL: https://-083cded2.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - מר צום שף
 
 מוצרים - מר צום שף
@@ -1899,7 +1899,7 @@ Description: המוצרים שלנו - מר צום שף
 
 ## פרטי המוצר
 
-URL: https://-083cded2.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - מר צום שף
 
 פרטי המוצר - מר צום שף
@@ -2107,7 +2107,7 @@ Description: פרטי המוצר - מר צום שף
 
 ## מוצרים
 
-URL: https://-083cded2.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - מר צום שף
 
 מוצרים - מר צום שף
@@ -2339,7 +2339,7 @@ Description: מוצרים - מר צום שף
 
 ## מדיניות פרטיות
 
-URL: https://-083cded2.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2613,7 +2613,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-083cded2.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2896,7 +2896,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-083cded2.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -3198,7 +3198,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה רבה - מר צום שף
 
-URL: https://-083cded2.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה על פנייתך. ההודעה שלך התקבלה בהצלחה אצל צוות מר צום שף - מסעדה / שירותי מזון.
 
 תודה רבה - מר צום שף
